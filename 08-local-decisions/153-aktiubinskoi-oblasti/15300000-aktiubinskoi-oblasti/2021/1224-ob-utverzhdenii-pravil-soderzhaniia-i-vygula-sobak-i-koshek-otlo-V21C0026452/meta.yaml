@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/163509/kaz/24.12.2021
   rus: https://zan.gov.kz/client/#!/doc/163509/rus/24.12.2021
+repealed_on: 2022-09-02
+repealed_by:
+  code: '170784'
+  key: G22C000145M
+  requisite: Решение маслихата Актюбинской области от 17 августа 2022 года № 145
+  title:
+    rus: Об утверждении Правил содержания и выгула домашних животных по Актюбинской области
+    kaz: Ақтөбе облысы бойынша үй жануарларын ұстау және серуендетудің қағидаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/170784/rus

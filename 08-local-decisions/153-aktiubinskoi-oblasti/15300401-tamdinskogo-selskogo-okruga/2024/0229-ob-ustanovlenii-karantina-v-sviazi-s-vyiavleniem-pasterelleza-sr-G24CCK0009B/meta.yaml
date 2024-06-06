@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/193942/kaz/29.02.2024
   rus: https://zan.gov.kz/client/#!/doc/193942/rus/29.02.2024
+repealed_on: 2024-06-11
+repealed_by:
+  code: '197507'
+  key: G24CCK0016B
+  requisite: Решение акима Токмансайского сельского округа Алгинского района Актюбинской области от 6 июня 2024 года № 16
+  title:
+    rus: О снятии карантина
+    kaz: Карантинді алу туралы
+  link: https://zan.gov.kz/client/#!/doc/197507/rus

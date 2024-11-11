@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/201025/kaz/26.09.2024
   rus: https://zan.gov.kz/client/#!/doc/201025/rus/26.09.2024
+repealed_on: 2024-11-18
+repealed_by:
+  code: '202615'
+  key: G24CCK0020B
+  requisite: Решение акима Токмансайского сельского округа Алгинского района Актюбинской области от 11 ноября 2024 года № 20
+  title:
+    rus: О снятии карантина
+    kaz: Карантинді алу туралы
+  link: https://zan.gov.kz/client/#!/doc/202615/rus

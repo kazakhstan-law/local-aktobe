@@ -1,0 +1,25 @@
+key: G26CL00044M
+akn: /akn/kz/act/2026-12-14/G26CL00044M
+act_code: '234479'
+requisite: Решение Хромтауского районного маслихата Актюбинской области от 14 декабря 2026 года № 44
+title:
+  rus: Об утверждении бюджета Коктауского сельского округа на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Көктау ауылдық округінің бюджетін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-01
+approved_by:
+- '153013000002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234479/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234479/rus/14.12.2026

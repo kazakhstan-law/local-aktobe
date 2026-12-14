@@ -1,0 +1,25 @@
+key: G26CL00052M
+akn: /akn/kz/act/2026-12-14/G26CL00052M
+act_code: '234497'
+requisite: Решение Хромтауского районного маслихата Актюбинской области от 14 декабря 2026 года № 52
+title:
+  rus: Об утверждении бюджета Тасоткельского сельского округа на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Тасөткел ауылдық округінің бюджетін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-01
+approved_by:
+- '153013000002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234497/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234497/rus/14.12.2026

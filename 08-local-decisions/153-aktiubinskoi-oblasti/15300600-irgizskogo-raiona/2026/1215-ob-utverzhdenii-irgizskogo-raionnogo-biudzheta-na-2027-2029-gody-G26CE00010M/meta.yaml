@@ -1,0 +1,25 @@
+key: G26CE00010M
+akn: /akn/kz/act/2026-12-15/G26CE00010M
+act_code: '234689'
+requisite: Решение Иргизского районного маслихата Актюбинской области от 15 декабря 2026 года № 10
+title:
+  rus: Об утверждении Иргизского районного бюджета на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Ырғыз аудандық бюджетін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-15
+in_force_from: 2027-01-01
+approved_by:
+- '153006000002'
+versions:
+- date: 2026-12-15
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-15
+  rus: 2026-12-15
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234689/kaz/15.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234689/rus/15.12.2026
